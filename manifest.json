@@ -1,0 +1,12 @@
+{
+    "name": "Work Life Tracker",
+    "short_name": "WorkLife",
+    "description": "Offline-first Work Life Tracker",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#F5F7FB",
+    "theme_color": "#4F46E5",
+    "orientation": "portrait",
+    "lang": "en",
+    "icons": []
+}
