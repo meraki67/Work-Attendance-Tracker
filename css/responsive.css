@@ -1,0 +1,19 @@
+@media (max-width:768px){
+
+    #main-content{
+
+        padding-bottom:90px;
+
+    }
+
+}
+
+@media (min-width:769px){
+
+    #main-content{
+
+        max-width:1200px;
+
+    }
+
+}

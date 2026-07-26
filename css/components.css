@@ -1,0 +1,33 @@
+.navbar{
+
+    background: rgba(255,255,255,.75);
+
+    backdrop-filter: blur(12px);
+
+    -webkit-backdrop-filter: blur(12px);
+
+    border-bottom:1px solid rgba(255,255,255,.2);
+
+    box-shadow: var(--shadow);
+
+}
+
+.navbar-brand{
+
+    color: var(--primary);
+
+    font-weight:700;
+
+}
+
+.card-modern{
+
+    background: var(--surface);
+
+    border-radius: var(--radius-md);
+
+    box-shadow: var(--shadow);
+
+    transition: var(--transition);
+
+}

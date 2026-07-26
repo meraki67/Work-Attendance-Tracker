@@ -24,6 +24,14 @@ body{
     min-height:100vh;
 }
 
+#layout{
+
+    min-height:100vh;
+
+    background:var(--background);
+
+}
+
 .card-modern{
 
     background:var(--surface);
