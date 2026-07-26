@@ -1,4 +1,4 @@
-import { saveTheme, loadTheme } from "./storage.js";
+import { saveTheme, loadTheme } from "../database/storage.js";
 
 export function setTheme(theme) {
 

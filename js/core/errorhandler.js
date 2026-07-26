@@ -1,5 +1,5 @@
 import { logError } from "./logger.js";
-import { showToast } from "./toast.js";
+import { showToast } from "../ui/toast.js";
 
 export function handleError(message, error = null) {
 

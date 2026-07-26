@@ -1,7 +1,7 @@
 import { APP } from "./constants.js";
-import { getTheme, setTheme } from "./utils.js";
-import { initializeDatabase } from "./database.js";
-import { showToast } from "./toast.js";
+import { getTheme, setTheme } from "../utils/utils.js";
+import { initializeDatabase } from "../database/database.js";
+import { showToast } from "../ui/toast.js";
 import { logInfo } from "./logger.js";
 import { handleError } from "./errorHandler.js";
 

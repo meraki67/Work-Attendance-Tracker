@@ -1,4 +1,4 @@
-import { STORAGE_KEYS, THEME } from "./constants.js";
+import { STORAGE_KEYS, THEME } from "../core/constants.js";
 
 export function saveTheme(theme) {
 
