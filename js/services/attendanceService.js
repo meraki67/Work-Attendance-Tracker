@@ -43,3 +43,45 @@ export async function getAttendanceList() {
     });
 
 }
+
+export async function deleteAttendance(id) {
+
+    return new Promise((resolve, reject) => {
+
+        const transaction = db.transaction("attendance", "readwrite");
+
+        const store = transaction.objectStore("attendance");
+
+        const request = store.delete(id);
+
+        request.onsuccess = () => resolve();
+
+        request.onerror = () => reject(request.error);
+
+    });
+
+}
+
+export async function updateAttendance(record) {
+
+    return new Promise((resolve, reject) => {
+
+        const transaction = db.transaction("attendance", "readwrite");
+
+        const store = transaction.objectStore("attendance");
+
+        const request = store.put({
+
+            ...record,
+
+            updatedAt: new Date().toISOString()
+
+        });
+
+        request.onsuccess = () => resolve(request.result);
+
+        request.onerror = () => reject(request.error);
+
+    });
+
+}
